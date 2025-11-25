@@ -1,0 +1,5 @@
+今天学习使用怎么用git
+学习了git add 上传文件
+git diff 可以查看更改内容
+git status 查看仓库的状态
+
